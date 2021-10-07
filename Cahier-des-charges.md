@@ -1,17 +1,17 @@
-# Introduction
+# 1. Introduction
 
 
-# Objectifs
-## Primaires
+# 2. Objectifs
+## 2.1 Primaires
 
-## Secondaires
+## 2.2 Secondaires
 
-## Optionnels
+## 2.3 Optionnels
 
-## Points chauds
+## 2.4 Points chauds
 
-# Maquettes
+# 3. Maquettes
 
 
-# Diagrammes
+# 4. Diagrammes
 
