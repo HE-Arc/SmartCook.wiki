@@ -8,6 +8,8 @@
 
 ## Optionnels
 
+## Points chauds
+
 # Maquettes
 
 
