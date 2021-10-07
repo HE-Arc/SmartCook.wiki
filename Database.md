@@ -7,7 +7,7 @@ For the **recipe**, we will use an API who will return the recipes containing th
 
 Each **ingredient** has an ID and a name to identify them.
 
-A recipe has one or more ingredients with a specific quantity.
+The table **R_Recipe_Ingredient** show that a recipe has one or more ingredients with a specific quantity.
 
-A user can have zero or more favorite recipes.
+The table **R_Favorite** show that an user can have zero or more favorite recipes.
 
