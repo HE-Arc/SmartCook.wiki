@@ -1,5 +1,5 @@
 
-![](https://i.imgur.com/GUMdlfW.png)
+![](https://i.imgur.com/Oze6hm2.png)
 
 Each **User** has an ID, an username, a password and a session for attributs. He can create an account, to log in and to log out.
 
