@@ -22,16 +22,15 @@ The goal here is to suggest recipes based of what the user has, and make it as s
 ### 2.1 Primary
 
 - Enter ingredients in a search bar.
-- Search and resolve process to output desired recipes.
-    - Find and use of an API to access worldwide recipes.
+- Create database with recipes, ingredients and the relation
 - User : 
     - Creation.
-    - Login, session and disconnect.
+    - Login and disconnect.
     - Manage account.
-- Creation of a database composed of ingredients, recipes and users.
-    - Recipes : use of an API to manage table.
-    - Ingredients : probably by hand, it will depends of what the API has to offer.
-    - Users : each user will have an ID, an username, a password and informations for his session.
+- Display recipes
+- Show a recipe
+- Edit a recipe
+- Delete a recipe
 
 ### 2.2 Secondary
 - Add categories to search process : 
@@ -43,6 +42,7 @@ The goal here is to suggest recipes based of what the user has, and make it as s
 ### 2.3 Optionnal
 - User can add some options in his profile, like allergies or a specific regime.
 - Add these options to search process.
+- Use an API to find recipes
 
 ## 3. Trouble spot 
 - Find and use an API for the recipes.
