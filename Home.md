@@ -1,3 +1,5 @@
+Serveur : https://smartcook.srvz-webapp.he-arc.ch/ 
+
 Dates importantes
 - Rendu final : 20 décembre 2021
 - Présentation : xxx
