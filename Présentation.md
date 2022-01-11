@@ -13,6 +13,7 @@
 ![](https://i.imgur.com/chMajGx.png)
 
 ![](https://i.imgur.com/QrzbaYK.png)
+Voir les maquettes dans la page "Mockups"
 
 ![](https://i.imgur.com/jBArW4i.png)
 
